@@ -1,0 +1,5 @@
+The Energy Demand AI project uses an XGBoost Regressor model to predict future electricity consumption.
+The model achieved a Mean Absolute Percentage Error (MAPE) of 1.56% on the test set.
+The R-squared (R2) score is 0.9656, which means the model explains over 96% of the variance in demand.
+Key features for prediction include Temperature, Hour of Day, and Lagged Demand (past values).
+This project is designed to help grid operators balance supply and demand more efficiently.
